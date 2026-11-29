@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
-  "notes": "New app icon.",
-  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.2.1.exe",
-  "size": 6704128,
-  "sha256": "b8509ca5447167e0cf60eb658329ad09b2d75e7287da1375bdf1176660f7058e",
+  "version": "1.3.0",
+  "notes": "New tool: MPP -> XML + Excel (any MS Project version). Choose where outputs are saved, and a live progress log.",
+  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.3.0.exe",
+  "size": 6732800,
+  "sha256": "5689316bd114b7bc03d9a9d61573de43ddb3b34e8e61cfc7251de129c03ab77d",
   "installer": {
-    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.2.1.exe",
-    "size": 2465396,
-    "sha256": "ef580031b4d0e26d7347746f6cd4ecdff9a37c10d72f6849b452144cc7a01660"
+    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.3.0.exe",
+    "size": 2470877,
+    "sha256": "719f581bfc4813375b045a1f77794220aa4ebf3595943b489aaaca30a5aa3b07"
   }
 }

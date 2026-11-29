@@ -1,7 +1,7 @@
 # PMO Toolkit — Releases
 
-Download the latest **PMO_Toolkit.exe** from [Releases](../../releases/latest) (or from the `builds/` folder).
-It is portable: no installation, just run it. Installed copies update themselves from this page.
+Install with the setup in `installers/` (or through Sahra Hub). Installed copies update themselves from this page.
+The bare program file is also in [Releases](../../releases/latest) and `builds/`, used by the in-app updater.
 
 Requirements: Windows 10/11, Microsoft Edge WebView2 Runtime, Microsoft Project and Microsoft Excel.
 
