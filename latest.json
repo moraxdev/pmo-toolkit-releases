@@ -1,12 +1,12 @@
 {
-  "version": "1.3.1",
-  "notes": "Much faster reading of tasks from MS Project, with timings for each step in the log.",
-  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.3.1.exe",
-  "size": 6734848,
-  "sha256": "4044bfecefa4010551c13caa72781f5f27473af4d27edef4a10ce941fd091225",
+  "version": "1.4.0",
+  "notes": "Excel output now styled like the OTC Excel View, plus a new Gantt sheet with phase-coloured monthly bars.",
+  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.4.0.exe",
+  "size": 6741504,
+  "sha256": "3d1022613273ebb0e187f3209fa4d0ccd7d6149e0c4cab76811b90cd54cef4e6",
   "installer": {
-    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.3.1.exe",
-    "size": 2469988,
-    "sha256": "dedbd510508e4a1c1323a43d724184896edc573f48ab6942c711be1de3643b94"
+    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.4.0.exe",
+    "size": 2473381,
+    "sha256": "6be7f28021541c935c3903fd0fc3db80a88a01101cb4ca3c38b04231897c2e54"
   }
 }
