@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
-  "notes": "Excel output now styled like the OTC Excel View, plus a new Gantt sheet with phase-coloured monthly bars.",
-  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.4.0.exe",
-  "size": 6741504,
-  "sha256": "3d1022613273ebb0e187f3209fa4d0ccd7d6149e0c4cab76811b90cd54cef4e6",
+  "version": "1.4.1",
+  "notes": "Styled Excel + Gantt sheet; updates now go through the installer so Sahra Hub shows the right version.",
+  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.4.1.exe",
+  "size": 6752768,
+  "sha256": "34b39eb4803a1453abeef9ce2a49625ce6dd05498d4e8c351fafd1de6d5ab5b3",
   "installer": {
-    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.4.0.exe",
-    "size": 2473381,
-    "sha256": "6be7f28021541c935c3903fd0fc3db80a88a01101cb4ca3c38b04231897c2e54"
+    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.4.1.exe",
+    "size": 2475897,
+    "sha256": "ba3ff26debdeee3110c5d9039be7067a0e4d029bda84d1313c698198580f511a"
   }
 }
