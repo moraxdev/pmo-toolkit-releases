@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
-  "notes": "Styled Excel + Gantt sheet; updates now go through the installer so Sahra Hub shows the right version.",
-  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.4.1.exe",
-  "size": 6752768,
-  "sha256": "34b39eb4803a1453abeef9ce2a49625ce6dd05498d4e8c351fafd1de6d5ab5b3",
+  "version": "1.4.2",
+  "notes": "Excel export much faster on big plans (row grouping fixed); Gantt month headers fixed; import check no longer flags end-of-day vs next-morning dates.",
+  "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/builds/PMO_Toolkit_v1.4.2.exe",
+  "size": 6753792,
+  "sha256": "27a80b57529e9a219470f077e607004e58d3b603722fe816e4414d331a2a1cc1",
   "installer": {
-    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.4.1.exe",
-    "size": 2475897,
-    "sha256": "ba3ff26debdeee3110c5d9039be7067a0e4d029bda84d1313c698198580f511a"
+    "url": "https://raw.githubusercontent.com/moraxdev/pmo-toolkit-releases/main/installers/PMO-Toolkit-Setup-1.4.2.exe",
+    "size": 2475947,
+    "sha256": "9d8525357e87e13fa5470117a05098773224ccdce9a56bbea107904a1984c728"
   }
 }
